@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e151-self-writing-research-2026-11-23": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e151-self-writing-research-2026-11-23/",
+   "decision_id": "fd_1a870d8854754ae3ac56e335",
+   "ip_flagged": 0,
+   "merkle_root": "13cdb17c44dbf9a3dfb185dbcfe379ea2d002178e8d61d1135e92133d36dd71e",
+   "seal_label": "OMEGA-000000084",
+   "seal_number": 84,
+   "sealed_at": "2026-11-23T21:14:05Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e151_offline.py: exit 0 \u00b7 22/22 checks passed"
+  }
+ }
+}
